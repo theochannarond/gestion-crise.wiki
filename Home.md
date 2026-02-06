@@ -81,7 +81,7 @@ Le Wiki est structuré autour des pages suivantes :
 
 # Que faire si…
 
-# 1- Vous êtes nouveau sur le projet
+### 1- Vous êtes nouveau sur le projet
 
 -Lire cette page intégralement
 
@@ -92,7 +92,7 @@ Le Wiki est structuré autour des pages suivantes :
 -Lire les Décisions Techniques récentes
 
 
-2- Une anomalie est détectée (métriques, fairness, production)
+### 2- Une anomalie est détectée (métriques, fairness, production)
 
 -Aller immédiatement sur Procédures de Crise
 
@@ -103,7 +103,7 @@ Le Wiki est structuré autour des pages suivantes :
 -Documenter toute action entreprise
 
 
-3- Vous êtes auditeur ou relecteur externe
+### 3- Vous êtes auditeur ou relecteur externe
 
 Ce Wiki contient l’ensemble des informations nécessaires pour :
 
