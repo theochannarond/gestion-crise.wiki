@@ -38,7 +38,7 @@ La crise C07 a mis en évidence que l’ambiguïté des responsabilités et la p
 
 ---
 
-### Responsable Code / Modélisation — Enzo
+### Responsable Code / Modélisation — Imane
 
 **Responsabilités**
 - Développement et maintenance du code ML  
